@@ -1,0 +1,19 @@
+# shopify-connector bundle 层。
+#
+# 这是插件自带的默认层；用户可在本 profile 的 cordis.patch.yml 里按 id 覆盖 config。
+# 店铺域名、凭据与数据目录都**不写默认值**：
+#   - 域名与 Client ID/Secret 由用户在「设置 → Shopify」或控制台「店铺」页填写
+#   - 数据目录默认落在 ~/.dsh/shopify-connector-data（可用 DSH_SHOPIFY_DATA_ROOT 覆盖）
+# 这样分发时不会把任何人的店铺或本机路径带给新用户。
+- insert:
+    - id: shopify-connector
+      name: 'shopify-connector'
+      config:
+        apiVersion: '2026-10'
+        productsDir: 'products'
+        ordersDir: 'orders'
+        themeDir: 'theme'
+        seoDir: 'seo'
+        stateDir: '.shopify-plugin'
+        syncConcurrency: 3
+        dryRunByDefault: true

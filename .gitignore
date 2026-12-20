@@ -1,0 +1,35 @@
+# dependencies
+node_modules/
+
+# build output
+dist/
+*.zip
+*.exe
+*.tgz
+
+# local DSH / plugin runtime data
+.shopify-plugin/
+shopify-connector-data/
+products/
+orders/
+costs/
+purchases/
+inventory/
+reconciliations/
+theme/
+backups/
+seo/
+tmp/
+
+# env / secrets
+.env
+.env.*
+credentials*.json
+*.pem
+*.key
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

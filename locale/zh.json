@@ -1,0 +1,11 @@
+{
+  "meta": {
+    "title": "Shopify 独立站",
+    "description": "Shopify 控制台：把本地商品目录同步到已授权店铺，并逐步提供订单导出、主题备份、SEO 与 GEO 审计。",
+    "detail": "docs/DETAIL.md"
+  },
+  "page": {
+    "title": "Shopify 独立站",
+    "subtitle": "商品同步 · 订单导出 · 主题备份 · SEO/GEO"
+  }
+}

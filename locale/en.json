@@ -1,0 +1,11 @@
+{
+  "meta": {
+    "title": "Shopify store",
+    "description": "Sync a local product workspace to an authorized Shopify store, with order export, theme backup, SEO and GEO audits.",
+    "detail": "docs/DETAIL.md"
+  },
+  "page": {
+    "title": "Shopify store",
+    "subtitle": "Product sync · Orders · Theme backup · SEO/GEO"
+  }
+}

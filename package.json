@@ -1,0 +1,52 @@
+{
+  "name": "shopify-connector",
+  "version": "0.44.0",
+  "description": "Shopify 独立站运营插件：本地商品目录同步、订单导出、物流、库存与轻量 ERP、主题备份、SEO/GEO 审计。",
+  "type": "module",
+  "main": "./index.js",
+  "license": "MIT",
+  "author": "lemonchenjr",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "shopify",
+    "ecommerce",
+    "erp"
+  ],
+  "engines": {
+    "dsh": "^0.3.0-rc.3"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib",
+    "cordis.patch.yml",
+    "locale",
+    "docs",
+    "icon.svg",
+    "README.md"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true
+    }
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/lemonchenjr/dsh-shopify-connector.git"
+  },
+  "homepage": "https://github.com/lemonchenjr/dsh-shopify-connector#readme",
+  "bugs": {
+    "url": "https://github.com/lemonchenjr/dsh-shopify-connector/issues"
+  }
+}

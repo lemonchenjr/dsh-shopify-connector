@@ -1,0 +1,44 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Shopify plugins for DSH",
+    "zh": "DSH Shopify 插件"
+  },
+  "description": {
+    "en": "Plugins for DeepSeek Harness",
+    "zh": "DeepSeek Harness 插件"
+  },
+  "plugins": [
+    {
+      "name": "shopify-connector",
+      "title": {
+        "zh": "Shopify 独立站",
+        "en": "Shopify store"
+      },
+      "description": {
+        "zh": "Shopify 控制台：商品同步、订单导出、物流、库存、售后、主题备份、SEO/GEO 审计、日报、对账与轻量 ERP。数据保存在本机。",
+        "en": "Shopify console for DeepSeek Harness: product sync, orders export, logistics, inventory, aftersale, theme backup, SEO/GEO audits, daily report, reconciliation and lightweight ERP. Local-first data."
+      },
+      "icon": "icons/shopify.svg",
+      "author": "lemonchenjr",
+      "homepage": "https://github.com/lemonchenjr/dsh-shopify-connector#readme",
+      "repository": {
+        "url": "https://github.com/lemonchenjr/dsh-shopify-connector"
+      },
+      "versions": [
+        {
+          "version": "0.44.0",
+          "publishTimestamp": 1797794091,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/lemonchenjr/dsh-shopify-connector.git",
+            "commit": "6534ff7edeb6ae9948dfc5b67e65dac45addd935"
+          },
+          "engines": {
+            "dsh": "^0.3.0-rc.3"
+          }
+        }
+      ]
+    }
+  ]
+}
