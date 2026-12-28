@@ -1,5 +1,19 @@
 # 更新日志（CHANGELOG）
 
+## 0.45.0 — 2026-12-28
+
+### 修复
+- 适配 DSH 0.4.0-rc.1
+  - `engines.dsh` 从 `^0.3.0-rc.3` 改为 `^0.4.0-rc.1`（旧范围会拒绝 0.4.0-rc.1，导致插件被跳过）
+  - DSH 0.4 将 timer 服务键迁到 `std:timer`（升级指南 v0.4.0-alpha.2 / cordis-std-timer）；日报调度改从 `std:timer` 读取 timer，取不到时才退回 `setInterval`
+  - 已核对 v0.3.0-rc.3 → 0.4.0-rc.1 的升级指南：本插件只使用 `ctx.effect`、`ctx.webServer.register`、`ctx.get`（credentials / timer）以及客户端 `slots` / `locale` / `window.__ModuleLoader__`，其余破坏性变更不涉及本插件
+- 更新 README 的 DSH 环境要求、安装版本号与 Discover 索引地址
+
+### 验证
+- 在 DSH 0.4.0-rc.1 上重新安装并启用成功（application: applied）
+- `GET /api/shopify/health` 返回 `{"ok":true,"plugin":"shopify-connector","version":"0.45.0"}`
+- 客户端 `sidebar.panellist` 的 `shopify` 条目已注册且处于 active 状态
+
 ## 0.44.0 — 2026-12-17
 
 ### 修复

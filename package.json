@@ -1,6 +1,6 @@
 {
   "name": "shopify-connector",
-  "version": "0.44.0",
+  "version": "0.45.0",
   "description": "Shopify 独立站运营插件：本地商品目录同步、订单导出、物流、库存与轻量 ERP、主题备份、SEO/GEO 审计。",
   "type": "module",
   "main": "./index.js",
@@ -14,7 +14,7 @@
     "erp"
   ],
   "engines": {
-    "dsh": "^0.3.0-rc.3"
+    "dsh": "^0.4.0-rc.1"
   },
   "exports": {
     ".": "./index.js",

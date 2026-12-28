@@ -69,7 +69,7 @@ export const inject = ['webServer']
 const CREDENTIAL_KEY = 'shopify-connector/client-credentials'
 const ROUTE_PREFIX = '/api/shopify'
 
-const VERSION = '0.44.0'
+const VERSION = '0.45.0'
 
 function orderOf(name) {
   const match = /^(\d{1,3})-/.exec(String(name))
@@ -2504,7 +2504,7 @@ export function apply(ctx, config) {
     return json(404, { ok: false, error: { message: `未知接口 ${method} ${path}` } })
   }
 
-  // 日报定时器：每分钟检查一次；有 DSH 的 timer 服务就用，没有就退回 setInterval。
+  // 日报定时器：每分钟检查一次；DSH 0.4 起 timer 服务键是 std:timer，没有该服务时退回 setInterval。
   ctx.effect(() => {
     const tick = () => {
       checkDailyReport().catch((cause) => {
@@ -2520,7 +2520,7 @@ export function apply(ctx, config) {
         store.log({ action: 'inventory.reconcile.error', summary: cause instanceof Error ? cause.message : String(cause) }).catch(() => {})
       })
     }
-    const timer = serviceOf(ctx, 'timer')
+    const timer = serviceOf(ctx, 'std:timer')
     const disposers = []
     if (timer !== undefined && typeof timer.interval === 'function') {
       disposers.push(timer.interval(tick, 60_000))
@@ -2598,4 +2598,3 @@ export function apply(ctx, config) {
     'shopify-connector: api routes',
   )
 }
-

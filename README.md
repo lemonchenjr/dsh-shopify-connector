@@ -1,4 +1,4 @@
-﻿# Shopify 独立站运营插件（DSH）
+# Shopify 独立站运营插件（DSH）
 
 把 Shopify 店铺的日常运营搬进 DeepSeek Harness：商品、订单、物流、库存、售后、SEO/GEO、日报、对账，以及一套轻量 ERP（供应商、采购单、收货、成本、流水、盘点、毛利、周转）。
 
@@ -6,7 +6,7 @@
 
 ## 环境要求
 
-- DSH `^0.3.0-rc.3`（0.3.0-rc.3 及以上、0.4.0 以下）
+- DSH `^0.4.0-rc.1`（0.4.0-rc.1 及以上、0.5.0 以下）
 - Shopify 店铺，能在后台创建自定义应用（Developer Dashboard App）
 
 ## 从 GitHub 安装
@@ -14,7 +14,7 @@
 在装好 DSH 的机器上执行：
 
 ```bash
-dsh plugin --profile desktop add github:lemonchenjr/dsh-shopify-connector#v0.44.0
+dsh plugin --profile desktop add github:lemonchenjr/dsh-shopify-connector#v0.45.0
 ```
 
 安装后在 DSH 的「插件」页确认 `shopify-connector` 已启用，必要时从托盘退出 DSH 再重新打开。
@@ -22,7 +22,7 @@ dsh plugin --profile desktop add github:lemonchenjr/dsh-shopify-connector#v0.44.
 也可以启用实验性的「Custom plugin indexes」后，在 Discover → Add index source 添加插件索引：
 
 ```
-https://cdn.jsdelivr.net/gh/lemonchenjr/dsh-shopify-connector@44a7194/market/index.json
+https://cdn.jsdelivr.net/gh/lemonchenjr/dsh-shopify-connector@v0.45.0/market/index.json
 ```
 
 > 建议安装时锁定 release tag 或完整 commit SHA。
