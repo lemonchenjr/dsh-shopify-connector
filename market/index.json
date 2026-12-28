@@ -27,6 +27,18 @@
       },
       "versions": [
         {
+          "version": "0.45.0",
+          "publishTimestamp": 1798458155,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/lemonchenjr/dsh-shopify-connector.git",
+            "commit": "9b3fcf68fb8e18b45db49ff2d9b0f741f399bdf5"
+          },
+          "engines": {
+            "dsh": "^0.4.0-rc.1"
+          }
+        },
+        {
           "version": "0.44.0",
           "publishTimestamp": 1797794333,
           "source": {
